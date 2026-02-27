@@ -3,11 +3,13 @@ import { RouterView } from 'vue-router';
 
 
 
+
 </script>
 
 <template>
   <main>   
     <RouterView />
+   <SonnerToaster />
   </main>
 </template>
 

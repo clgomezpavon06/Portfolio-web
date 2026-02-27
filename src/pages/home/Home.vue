@@ -1,12 +1,38 @@
 <script lang="ts" setup>
+import Button from '@/components/ui/button/Button.vue';
+
 
 
 </script>
 
 <template>
 
-<h1>Diseño web y apps interactivas</h1>
+ <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-[#fdeeca]">
 
+    <!-- Nombre -->
+    <h1 class="text-[120px] md:text-7xl tracking-tight mb-1 text-[#f15443] font-display">
+      Claragp
+    </h1>
+
+    <!-- Subtítulo -->
+    <p class="text-xl md:text-xl max-w-xl mb-12 opacity-70 text-[#f15443]">
+      Bienvenid@ a mi portfolio
+    </p>
+    <div class="flex flex-row gap-4">
+    <Button class="bg-[#f15443] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"> 
+       Sobre mí 
+    </Button>
+    <Button class="bg-[#f15443] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"> 
+        Mis proyectos
+    </Button>
+    <Button class="bg-[#f15443] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"> 
+       Contacto
+    </Button>
+
+
+    </div>
+   
+    </section>
 
 </template>
 
