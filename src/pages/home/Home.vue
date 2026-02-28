@@ -10,7 +10,7 @@ import Button from '@/components/ui/button/Button.vue';
  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-[#fdeeca]">
 
     <!-- Nombre -->
-    <h1 class="text-[120px] md:text-7xl tracking-tight mb-1 text-[#f15443] font-display">
+    <h1 class="text-8xl md:text-100xl tracking-tight mb-1 text-[#f15443] font-display">
       Claragp
     </h1>
 
