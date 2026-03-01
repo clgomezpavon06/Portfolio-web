@@ -24,16 +24,16 @@ import Button from '@/components/ui/button/Button.vue';
 
     <div class="flex flex-row gap-4">
     <Button 
-    class="bg-[#f15443] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"> 
+    class="bg-[#f15443] text-[#fdeeca] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"> 
         <RouterLink to="/sobremí"> Sobre mí  </RouterLink> 
     </Button>
     <Button 
-    class="bg-[#f15443] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"
+    class="bg-[#f15443] text-[#fdeeca] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"
     > 
         <RouterLink to="/misproyectos"> Mis proyectos  </RouterLink> 
     </Button>
     <Button 
-    class="bg-[#f15443] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"
+    class="bg-[#f15443] text-[#fdeeca] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"
     > 
        <RouterLink to="/contacto"> Contactos  </RouterLink> 
     </Button>

@@ -1,6 +1,8 @@
 <script setup lang="ts">
+import CarrusImaginum from '@/components/CarrusImaginum.vue';
 import NavigatorPrimarius from '@/components/NavigatorPrimarius.vue';
 import { scrollToSection } from '@/utils/scrollToSection';
+const photosInterests = ["megustalamusica", "megustalaescritura","megustalailustración" ]; 
 const menuItems = [
   {
   label: 'Portada',
@@ -30,11 +32,11 @@ const menuItems = [
     <section>
                 <!-- Imagen y texto portada -->
         <div class="min-h-screen flex flex-col-reverse gap-8 justify-center items-center md:flex-row md:gap-12  bg-[#fdeeca]  ">
-        <img src="/imagines/miniyo.png" alt=""
+         <img src="/imagines/miniyo.png" alt="imagen no disponible :("
             class="h-100 md:h-120 lg:h-140 w-auto object-contain 
             transition-transform duration-300 ease-out
             hover:rotate-2 hover:-translate-y-2"       
-            >
+        >
                 <!-- Solo texto -->
             <div class="flex flex-col justify-center items-start px-6 py-10">
             <!-- título -->
@@ -51,12 +53,21 @@ const menuItems = [
         </div>
     </section>
 
-<section id="interests">
-    <h1 class="min-h-screen">MIS INTERESES</h1>
+<section id="interests"
+class="  bg-[#f15443] flex flex-col justify-center items-center min-h-[60vh] lg:min-h-[95vh] gap-5"
+>
+     <h1 class="hidden md:block md:text-8xl tracking-tight mb-1 md:text-left text-[#fdeeca] font-display"> Mis intereses </h1>
+        <CarrusImaginum
+            :photos="photosInterests"
+            basePath="/imagines"
+            :autoPlayDelay="2000"
+        />
 </section>
     
-<section id="skills">
-    <h1 class="min-h-screen">MIS Habilidades</h1>
+<section id="skills"
+>
+    <h1 class="min-h-screen">Mis Habilidades</h1>
+
 </section>
     
     
