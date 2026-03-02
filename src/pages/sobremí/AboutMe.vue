@@ -2,6 +2,7 @@
 import CarrusImaginum from '@/components/CarrusImaginum.vue';
 import NavigatorPrimarius from '@/components/NavigatorPrimarius.vue';
 import { scrollToSection } from '@/utils/scrollToSection';
+import { ref } from 'vue';
 const photosInterests = ["megustalamusica", "megustalaescritura","megustalailustración" ]; 
 const menuItems = [
   {
@@ -18,9 +19,60 @@ const menuItems = [
   label: 'Habilidades',
   href:'#skills',
   onClick: () => scrollToSection('#skills')
+  },
+  {
+  label: 'Programas',
+  href:'#programms',
+  onClick: () => scrollToSection('#programms')
   }
- 
 ]
+
+const programas = [
+  {
+    nombre: "Photoshop",
+    icono: "photoshop.png",
+    descripcion: "Postproducción fotográfica y digitalización de imagen"
+  },
+  {
+    nombre: "Illustrator",
+    icono: "illustrator.png",
+    descripcion: "Ilustración vectorial"
+  },
+  {
+    nombre: "InDesign",
+    icono: "indesign.png",
+    descripcion: "Maquetación y diseño editorial"
+  },
+  {
+    nombre: "Blender",
+    icono: "blender.png",
+    descripcion: "Impresión y modelado 3D"
+  },
+  {
+    nombre: "Procreate",
+    icono: "procreate.png",
+    descripcion: "Ilustración digital"
+  },
+  {
+    nombre: "Premiere",
+    icono: "premiere.png",
+    descripcion: "Edición de videos"
+  }
+]
+const programaActivo = ref<Programa | null>(null)
+type Programa = {
+  nombre: string
+  icono: string
+  descripcion: string
+}
+
+function abrirPrograma(programa:Programa) {
+  programaActivo.value = programa
+}
+
+function cerrarPrograma() {
+  programaActivo.value = null
+}
 </script>
 
 
@@ -61,12 +113,92 @@ class="  bg-[#f15443] flex flex-col justify-center items-center min-h-[60vh] lg:
             :photos="photosInterests"
             basePath="/imagines"
             :autoPlayDelay="2000"
+            variant="cream"
         />
 </section>
     
 <section id="skills"
+class="  bg-[#fdeeca] flex flex-col justify-center items-center min-h-[60vh] lg:min-h-[95vh] gap-5"
 >
-    <h1 class="min-h-screen">Mis Habilidades</h1>
+     <h1 class="hidden md:block md:text-8xl tracking-tight mb-1 md:text-left text-[#f15443] font-display"> Mis habilidades </h1>
+        <CarrusImaginum
+            :photos="photosInterests"
+            basePath="/imagines"
+            :autoPlayDelay="2000"
+            variant="red"
+        />
+</section>
+
+<section id="programms"
+class="bg-[#fdeeca] flex flex-col justify-center items-center 
+       min-h-[60vh] lg:min-h-[95vh] gap-10 py-20">
+
+  <h1 class="md:text-8xl tracking-tight text-[#f15443] font-display">
+    Programas que utilizo
+  </h1>
+
+  <!-- GRID -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto px-6">
+    <div
+      v-for="programa in programas"
+      @click="abrirPrograma(programa)"
+      :key="programa.nombre"
+      class=" cursor-pointer flex items-center gap-6 bg-[#f15443] backdrop-blur-sm 
+             p-6 rounded-2xl shadow-md 
+             transition-all duration-300 
+             hover:-translate-y-1 hover:shadow-xl"
+    >
+      <img 
+        :src="`/imagines/programas/${programa.icono}`"
+        class="h-16 w-16 object-contain"
+      />
+
+      <div>
+        <h3 class="text-2xl font-display text-[#fdeeca]">
+          {{ programa.nombre }}
+        </h3>
+      </div>
+    </div>
+
+  </div>
+  <!-- La tarjeta se hace más grande al hacer click -->
+   <!-- Transición -->
+    <Transition name="fade">
+  <div 
+  v-if="programaActivo"
+  class="fixed inset-0 bg-[#f15443]/20 backdrop-blur-sm transition
+         flex items-center justify-center z-50"
+  @click="cerrarPrograma"
+>
+  <div 
+    class="bg-[#fdeeca] rounded-3xl p-10 max-w-lg w-full 
+           shadow-2xl relative
+           transition-all duration-300"
+    @click.stop
+  >
+    <img 
+      :src="`/imagines/programas/${programaActivo.icono}`"
+      class="h-24 w-24 object-contain mb-6"
+    />
+
+    <h3 class="text-3xl font-display text-[#f15443] mb-4">
+      {{ programaActivo.nombre }}
+    </h3>
+
+    <p class="text-[#f15443]/80">
+      {{ programaActivo.descripcion }}
+    </p>
+
+    <button 
+      class="absolute top-4 right-4 text-[#f15443] text-xl"
+      @click="cerrarPrograma"
+    >
+      ✕
+    </button>
+  </div>
+  
+</div>
+</Transition>
 
 </section>
     
@@ -75,5 +207,13 @@ class="  bg-[#f15443] flex flex-col justify-center items-center min-h-[60vh] lg:
 
 
 <style scoped>
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.3s ease;
+}
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
 
 </style>

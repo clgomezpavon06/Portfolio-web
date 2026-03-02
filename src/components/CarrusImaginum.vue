@@ -8,6 +8,7 @@ import {
   CarouselPrevious,
 } from '@/components/ui/carousel'
 import Autoplay from 'embla-carousel-autoplay'
+import { computed } from 'vue'
 
 interface Props{
     photos: string[]
@@ -15,14 +16,16 @@ interface Props{
     autoPlayDelay?: number
     loop?: boolean
     dragFree?:boolean
+    variant?: 'cream' | 'red'
 }
 
 const props = withDefaults(defineProps<Props>(), {
     autoPlayDelay:2000,
     loop:true,
-    dragFree: true
+    dragFree: true,
+    variant: 'cream'
 })
-
+const isCream = computed(() => props.variant === 'cream')
 </script>
 
 <template>
@@ -39,8 +42,15 @@ const props = withDefaults(defineProps<Props>(), {
     <CarouselContent>
       <CarouselItem v-for="(photo, index) in props.photos" :key="index">
         <div class="p-5 flex flex-row justify-center items-center">
-          <Card class="bg-[#fdeeca] border-none">
-            <CardContent class="bg-[#fdeeca] flex aspect-6/4 items-center justify-center p-6 ">
+          <Card :class="[
+          'border-none',
+            isCream ? 'bg-[#fdeeca]' : 'bg-[#f15443]'
+          ]">
+            <CardContent   
+            :class="[
+            'flex aspect-6/4 items-center justify-center p-6',
+             isCream ? 'bg-[#fdeeca]' : 'bg-[#f15443]'
+            ]">
 
              <img :src="`${props.basePath}/${photo}.png`" 
              :alt="`Image ${index + 1}`"
@@ -51,8 +61,20 @@ const props = withDefaults(defineProps<Props>(), {
         </div>
       </CarouselItem>
     </CarouselContent>
-    <CarouselPrevious class="bg-[#fdeeca] text-[#f15443] hidden md:flex justify-center items-center hover:border-[3px] hover:border-[#fdeeca] hover:bg-[#f15443] hover:text-[#fdeeca]"/>
-    <CarouselNext  class="bg-[#fdeeca] text-[#f15443] hidden md:flex justify-center items-center hover:border-[3px] hover:border-[#fdeeca] hover:bg-[#f15443] hover:text-[#fdeeca]"/>
+    <CarouselPrevious 
+    :class="[
+    'hidden md:flex justify-center items-center',
+    isCream
+      ? 'bg-[#fdeeca] text-[#f15443] hover:border-[3px] hover:border-[#fdeeca] hover:bg-[#f15443] hover:text-[#fdeeca]'
+      : 'bg-[#f15443] text-[#fdeeca] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]'
+   ]"/>
+    <CarouselNext  
+    :class="[
+    'hidden md:flex justify-center items-center',
+    isCream
+      ? 'bg-[#fdeeca] text-[#f15443] hover:border-[3px] hover:border-[#fdeeca] hover:bg-[#f15443] hover:text-[#fdeeca]'
+      : 'bg-[#f15443] text-[#fdeeca] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]'
+  ]"/>
   </Carousel>
 
 </template>

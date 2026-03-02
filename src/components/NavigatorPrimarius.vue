@@ -59,7 +59,7 @@ const videreMenu = ref<boolean>(true)
   </Toggle>
 
   <nav v-if="videreMenu"
-  class="fixed top-0 left-0 w-full z-50 bg-[#f15443] h-17 flex flex-row sm:flex-row justify-between px-3"
+  class="fixed top-0 left-0 w-full z-50 bg-[#f15443] h-17  border-b-2 border-[#fdeeca] flex flex-row sm:flex-row justify-between px-3"
   >
       <RouterLink :to="homeRoute">
           <HouseHeart
