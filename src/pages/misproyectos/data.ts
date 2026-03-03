@@ -42,16 +42,16 @@ export const characters = [
   
   {
     id: 4, 
-    nomen: "Homer Simpson",
-    imago: "homer.png",
+    nomen: "Maquetación artículo",
+    imago: "miniaturaArticulo.jpg",
     quote: "¡En teoría, el comunismo funciona! En teoria",
     descriptione: "Esposo de Marge Simpson y padre de tres hijos: Bart, Lisa y Maggie. Trabaja como auxiliar de mantenimiento en la planta de la fábrica nuclear de Springfield. Homer se caracteriza por ser perezoso, soñador, ocasionalmente torpe, amante de la cerveza."
   },
   
   {
     id: 5,
-    nomen: "Dr. Nick",
-    imago: "nick.png",
+    nomen: "Diseño de packaging",
+    imago: "miniaturaChocolate.png",
     quote: "¿Inflamable significa inflamable? ¡Qué país!",
     descriptione: "Doctor ignorante y descuidado. Su verdadero nombre es Nick Riviera y se presenta como nacido en Cuba. Estudió medicina por correo en la Universidad de Costa Rica, título conseguido casi sin estudiar. Como médico, es incompetente, descuidado y más preocupado por salvar su propio pellejo que por tratar a sus pacientes con el cuidado y respeto que merecen"
   },

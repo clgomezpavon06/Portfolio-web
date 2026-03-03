@@ -1,18 +1,29 @@
 <script lang="ts" setup>
 import Button from '@/components/ui/button/Button.vue';
 
-
+ 
 
 </script>
 
 <template>
 
  <section class="min-h-screen flex flex-col justify-center items-center text-center px-6 bg-[#fdeeca]">
+<div class="flex">
+ <img src="/imagines/estrellitadcha.png" alt=""
+ class="h-25 object-contain  transition-transform duration-300 ease-out
+ hover:rotate-2 hover:-translate-y-2"
+ >
 
-    <!-- Nombre -->
-    <h1 class="text-8xl md:text-100xl tracking-tight mb-1 text-[#f15443] font-display">
+  <h1 class="text-8xl md:text-100xl tracking-tight mb-1 text-[#f15443] font-display">
       Claragp
     </h1>
+ <img src="/imagines/estrellitaizda.png" alt=""
+ class="h-25 object-contain transition-transform duration-300 ease-out
+ hover:rotate-2 hover:-translate-y-2"
+ >
+</div>
+   
+  
 
     <!-- Subtítulo -->
 
@@ -28,7 +39,7 @@ import Button from '@/components/ui/button/Button.vue';
         <RouterLink to="/sobremí"> Sobre mí  </RouterLink> 
     </Button>
     <Button 
-    class="bg-[#f15443] text-[#fdeeca] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"
+    class="bg-[#f15443] text-[#fdeeca] hover:border-[3px] hover:border-[#4874b5] hover:bg-[#fdeeca] hover:text-[#4874b5]"
     > 
         <RouterLink to="/misproyectos"> Mis proyectos  </RouterLink> 
     </Button>
