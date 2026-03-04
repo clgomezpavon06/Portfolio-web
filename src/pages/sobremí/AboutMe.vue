@@ -202,7 +202,6 @@ class="bg-[#fdeeca] flex flex-col justify-center items-center
 
 </section>
     
-    
 </template>
 
 

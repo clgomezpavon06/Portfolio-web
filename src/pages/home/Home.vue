@@ -46,10 +46,10 @@ import Button from '@/components/ui/button/Button.vue';
     <Button 
     class="bg-[#f15443] text-[#fdeeca] hover:border-[3px] hover:border-[#f15443] hover:bg-[#fdeeca] hover:text-[#f15443]"
     > 
-       <RouterLink to="/contacto"> Contactos  </RouterLink> 
+       <RouterLink to="/contacto"> Contacto </RouterLink> 
     </Button>
     </div>
-   
+
     </section>
 
 </template>
