@@ -10,6 +10,8 @@ import {
   PenLine, // substack
 } from "lucide-vue-next"
 import Card from '@/components/ui/card/Card.vue';
+import CardContent from '@/components/ui/card/CardContent.vue';
+import { ref } from 'vue';
 
 
 const menuItems = [
@@ -82,12 +84,18 @@ const socials: Social[] = [
  <section id="socialmedia">
   <div class="min-h-screen min-w-screen bg-[#fdeeca] flex justify-center items-center flex-col">
         <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">Contacto</h1>
-        <div class="flex">
-     <Card class="rounded-full bg-[#f15443] w-20 h-10 hover:w-40 transition-all mt-7"
+        <!-- <div class="flex"> -->
+     <!-- <Card class="rounded-full bg-[#f15443] w-20 h-10 hover:w-40 transition-all mt-7"
      v-for="Social in socials">
+    <CardContent>
+    <img class="text-2xl font-display text-[#fdeeca]">
+          {{ Social.icon}}
+        </img>
+    </CardContent>
+    </Card> -->
 
-    </Card>
-   </div>
+   <!-- </div> -->
+    
     </div>
 
 
