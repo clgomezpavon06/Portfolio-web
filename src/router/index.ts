@@ -3,6 +3,9 @@ import Home from "@/pages/home/Home.vue";
 import Projects from "@/pages/misproyectos/Projects.vue";
 import AboutMe from "@/pages/sobremí/AboutMe.vue";
 import Secret from "@/pages/secret/Secret.vue";
+import Music from "@/pages/secret/Music.vue";
+import TV from "@/pages/secret/TV.vue";
+
 import { createRouter, createWebHashHistory } from "vue-router";
 
 
@@ -38,7 +41,19 @@ export const router = createRouter({
     {
       path: '/secreta',
       name: 'secreta',
-      component: Secret
+      component: Secret,
+      children: [
+        {
+          path: 'music',
+          name: 'music',
+          component: Music
+        },
+        {
+          path: 'tv',
+          name: 'tv',
+          component: TV 
+        }
+      ]
     }
   ]
 })

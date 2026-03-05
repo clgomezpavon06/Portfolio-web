@@ -14,6 +14,7 @@ import CardContent from '@/components/ui/card/CardContent.vue';
 import { ref } from 'vue';
 
 
+
 const menuItems = [
   {
   label: 'Redes sociales',
