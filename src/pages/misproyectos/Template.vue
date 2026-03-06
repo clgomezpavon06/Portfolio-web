@@ -15,7 +15,8 @@ import { HouseHeart } from 'lucide-vue-next';
         </RouterLink>
         <p class="text-[#fdeeca] text-[24px] mt-5 font-archive"> ~mis proyectos~ </p>
 
-        <nav class="flex gap-4 mt-5"> 
+<nav class="flex gap-4 mt-5"> 
+   
             <button class="border-2 border-[#2f496f] px-4 py-1 bg-[#fdeeca] hover:-translate-y-1 transition text-[#2f496f]">
                  <RouterLink to="/misproyectos">
                     Intro
@@ -24,7 +25,7 @@ import { HouseHeart } from 'lucide-vue-next';
        
 
 
- <button class="border-2 border-[#2f496f] px-4 py-1 bg-[#fdeeca] hover:-translate-y-1 transition text-[#2f496f]">
+            <button class="border-2 border-[#2f496f] px-4 py-1 bg-[#fdeeca] hover:-translate-y-1 transition text-[#2f496f]">
                  <RouterLink to="/misproyectos/galeria" >
                     Galería
                  </RouterLink>            

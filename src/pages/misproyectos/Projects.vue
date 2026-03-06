@@ -35,11 +35,11 @@ const irProyecto = (id:number) => {
 <div
 v-for="(proyecto, index) in listaProyectos"
 :key="proyecto.id"
-class="relative bg-white p-3 pb-8 shadow-xl w-64
+class="relative bg-[#fcf5e3] p-3 pb-8 shadow-xl w-64
 transition duration-300
 hover:scale-105
 group
-cursor-pointer"
+cursor-pointer border-2 border-[#4874b5]  "
 :class="index % 2 === 0 ? 'rotate-[-4deg]' : 'rotate-3'"
 >
 
@@ -48,7 +48,7 @@ cursor-pointer"
 :src="`/imagines/proyectos/${proyecto.imago}`"
 class="w-full h-48 object-cover"
 />
-<p class="text-center mt-4 text-lg">
+<p class="text-center mt-4 text-lg text-[#4874b5] font-secret">
 {{ proyecto.nomen}}
 </p>
 
@@ -61,7 +61,7 @@ flex items-center justify-center"
 
 <button
 @click="irProyecto(proyecto.id)"
-class="bg-[#fdeeca] text-[#4874b5] px-4 py-2 rounded-md font-semibold
+class="bg-[#fdeeca] text-[#4874b5] px-4 py-2 font-archive
 hover:scale-110 transition"
 >
 Ver proyecto
@@ -78,10 +78,10 @@ Ver proyecto
           <button
             @click="ireAdPagina(nuncPagina - 1)"
             :disabled="nuncPagina === 1"
-            :class="['px-4 py-2 rounded-md font-medium transition-colors ',
+            :class="['px-4 py-2  font-archive transition-colors ',
               nuncPagina === 1
               ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
-              : 'bg-[#4874b5]  text-[#fdeeca] hover:bg-[#fdeeca] hover:text-[#4874b5] hover:border-2 hover:border-[#4874b5]'
+              : '  text-[#4874b5] hover:bg-[#fdeeca] hover:text-[#4874b5] hover:border-2 hover:border-[#4874b5]'
             ]"
           >
             Anterior
@@ -90,10 +90,10 @@ Ver proyecto
           <button
             v-for="pagina in paginaNumeri"
             @click="ireAdPagina(pagina)"
-            :class="['w-10 h-10 rounded-md font-medium transition-colors  ', 
+            :class="['w-10 h-10  font-archive transition-colors  ', 
             nuncPagina === pagina
             ? ' bg-[#2f496f] text-[#fdeeca]'
-            : 'bg-[#4874b5]  text-[#fdeeca] hover:bg-[#fdeeca] hover:text-[#4874b5] hover:border-2 hover:border-[#4874b5] '
+            : '  text-[#4874b5] hover:bg-[#fdeeca] hover:text-[#4874b5] hover:border-2 hover:border-[#4874b5] '
             ]"
           >
             {{ pagina }}
@@ -102,10 +102,10 @@ Ver proyecto
           <button
              @click="ireAdPagina(nuncPagina + 1)"
               :disabled="nuncPagina === totalPaginae"
-              :class="['px-4 py-2 rounded-md font-medium transition-colors ',
+              :class="['px-4 py-2  font-archive transition-colors ',
               nuncPagina === totalPaginae
               ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
-              : 'bg-[#4874b5]  text-[#fdeeca] hover:bg-[#fdeeca] hover:text-[#4874b5] hover:border-2 hover:border-[#4874b5]'
+              : '  text-[#4874b5] hover:bg-[#fdeeca] hover:text-[#4874b5] hover:border-2 hover:border-[#4874b5]'
         ]"
             
           >

@@ -12,8 +12,20 @@ export const proyectos = [
     id: 0,
     nomen: "Cómic",
     imago: "miniaturaComic.jpg",
+     images: [
+      '/imagines/proyectos/comcFinal.jpg',
+      '/imagines/proyectos/entintadocómic.jpeg',
+      '/imagines/proyectos/procesoComic1.png',
+      '/imagines/proyectos/procesoComic2.png',
+      '/imagines/proyectos/procesoComic3.png',
+      '/imagines/proyectos/comcFinal.jpg',
+      '/imagines/proyectos/entintadocómic.jpeg',
+      '/imagines/proyectos/procesoComic1.png',
+      '/imagines/proyectos/procesoComic2.png',
+      '/imagines/proyectos/procesoComic3.png'
+    ],
     quote: "¿Por qué me evitan? ¿Mi rostro marchito te recuerda el sombrío espectro de la muerte?",
-    descriptione: "Es un anciano, a menudo un poco entrometido, con sentido del humor y una gran tendencia a decir ridiculeces. Es un veterano de la Segunda Guerra Mundial que se retiró de su trabajo como músico de Orquesta de Jazz, sólo para encontrar que ya no eran una gran cosa. Abe lucha con un alcoholismo crónico y está muy vinculado a la explotación laboral."
+    descriptione: "Para este proyecto hice un cómic acerca de una anécdota personal. Combiné la técnica analógica y la digital, haciendo así el entintado a mano y el color en digital. Durante el proceso aprendí a sintetizar y encontrar la mejor manera de representar situaciones, expresiones, movimiento, espacios y personajes."
   },
 
   {
