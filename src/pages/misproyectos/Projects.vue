@@ -1,18 +1,20 @@
 <script setup lang="ts">
-import { HouseHeart } from 'lucide-vue-next';
-import { Card,CardContent } from '@/components/ui/card';
-import { characters } from './data';
+
+
+import { proyectos } from './data';
 import { computed, ref } from 'vue';
 import { router } from '@/router';
+
+
 //código genérico para paginadores
 //const listaSimpsons = ref<Character[]>(characters.slice(0,6))
-const inPagina = 6
+const inPagina = 2
 const nuncPagina= ref(1)
-const totalPaginae = Math.ceil(characters.length / inPagina)
+const totalPaginae = Math.ceil(proyectos.length / inPagina)
 const listaProyectos = computed(() => {
   const inicio = (nuncPagina.value - 1) * inPagina
   const fin= inicio + inPagina
-  return characters.slice(inicio,fin)
+  return proyectos.slice(inicio,fin)
 })
 const ireAdPagina = (pagina:number) => {
   if(pagina >= 1 && pagina <= totalPaginae ){
@@ -20,51 +22,57 @@ const ireAdPagina = (pagina:number) => {
   }
 }
 const paginaNumeri: number[] = [...Array(totalPaginae)].map((_, i)=> i + 1)
+
+const irProyecto = (id:number) => {
+  router.push(`/misproyectos/${id}`)
+}
 </script>
 
 
 <template>
 
-  <div class="bg-[#4874b5] h-20 flex flex-row justify-start">
-         <RouterLink to="homeRoute">
-            <HouseHeart
-         class=" mt-2 mb-2 h-15 w-17 rounded-lg text-[#fdeeca]  hover:bg-[#fdeeca]
-          hover:text-[#4874b5]  transition-colors ml-5"
-         />
-        </RouterLink>
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-10 p-10">
+<div
+v-for="(proyecto, index) in listaProyectos"
+:key="proyecto.id"
+class="relative bg-white p-3 pb-8 shadow-xl w-64
+transition duration-300
+hover:scale-105
+group
+cursor-pointer"
+:class="index % 2 === 0 ? 'rotate-[-4deg]' : 'rotate-3'"
+>
+
+
+<img
+:src="`/imagines/proyectos/${proyecto.imago}`"
+class="w-full h-48 object-cover"
+/>
+<p class="text-center mt-4 text-lg">
+{{ proyecto.nomen}}
+</p>
+
+<div
+class="absolute inset-0 bg-black/40 opacity-0
+group-hover:opacity-100
+transition
+flex items-center justify-center"
+>
+
+<button
+@click="irProyecto(proyecto.id)"
+class="bg-[#fdeeca] text-[#4874b5] px-4 py-2 rounded-md font-semibold
+hover:scale-110 transition"
+>
+Ver proyecto
+</button>
+
+</div>
+
   </div>
-
-    <div class="min-h-screen min-w-screen bg-[#fdeeca]"> 
-         <div class="flex flex-col items-center justify-center gap-8 w-full mx-auto"> 
-      <header class="flex flex-col-reverse gap-20 justify-center items-center md:flex-row md:gap-12">
-        
-            <div class=" flex flex-row justify-center items-start px-6 py-10">
-             
-               <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#4874b5] font-display text-left">
-                Mis proyectos                
-               </h1>
-            </div>
-   </header>
-   <div class="flex flex-col items-center justify-center gap-8 w-full max-w-350 my-8 mx-auto bg-[#fdeeca]">
-
-    <div class="grid grid-cols-2 md:grid-cols-3 gap-8 mx-auto">
-
-        <Card 
-        class=" bg-[#4874b5] text-[#fdeeca] cursor-pointer w-55 h-60 hover:bg-[#fdeeca] hover:text-[#4874b5] hover:border-2 object-contain 
-         hover:border-[#4874b5] transition-transform duration-300 ease-out hover:rotate-2 hover:-translate-y-2"
-        v-for="character in listaProyectos"
-        >
-        <CardContent class="flex flex-col items-center gap-1 w-full px-0"
-        @click="router.push(`/imagines/proyectos/${character.id}`)"
-        >
-          <img 
-          :src="`/imagines/proyectos/${ character.imago }`" alt=""
-          class="w-48 h-42 object-cover object-top mt-2 bg-[#fdeeca] rounded-t-md"
-          >
-          <h2 class="font-medium font-display text-lg ">{{ character.nomen }}</h2>
-        </CardContent>
-       </Card>
-       </div>
+     
+  
+</div>
        
        <div class="flex items-center justify-center gap-2 mt-4">
           <button
@@ -107,15 +115,13 @@ const paginaNumeri: number[] = [...Array(totalPaginae)].map((_, i)=> i + 1)
 
 
 
-   </div>
-            
-        </div>
+   
 
 
 
 
       
-    </div>
+    
        
    
    

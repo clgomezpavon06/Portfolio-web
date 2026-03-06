@@ -7,6 +7,9 @@ import Music from "@/pages/secret/Music.vue";
 import Cine from "@/pages/secret/Cine.vue";
 
 import { createRouter, createWebHashHistory } from "vue-router";
+import Template from "@/pages/misproyectos/Template.vue";
+import Introduction from "@/pages/misproyectos/Introduction.vue";
+import InfoProject from "@/pages/misproyectos/InfoProject.vue";
 
 
 
@@ -32,8 +35,20 @@ export const router = createRouter({
     {
       path: '/misproyectos',
       name: 'misproyectos',
-      component: Projects
-    },
+      component: Template,
+        children: [
+    { path: '', 
+      component: Introduction },
+    { path: 'galeria', 
+      component: Projects },
+       {
+      path: ':id',
+      name: 'infoPoject',
+      component: InfoProject
+    }
+    
+  ]
+},
     {
       path: '/contacto',
       name: 'contacto',

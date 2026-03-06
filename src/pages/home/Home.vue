@@ -10,7 +10,7 @@ import Button from '@/components/ui/button/Button.vue';
 
  <section class="h-screen w-screen overflow-hidden fixed flex flex-col justify-center items-center text-center px-6 bg-[#fdeeca]">
     
- <div class="flex flex-row gap-15 justify-start mb-50">
+ <div class="flex flex-row gap-15 justify-start mb-50 font-archive">
     <img src="/imagines/button.png" alt=""
     class="h-15 pb-5"
     >
@@ -58,7 +58,7 @@ import Button from '@/components/ui/button/Button.vue';
 
     <!-- Subtítulo -->
 
-    <p class="text-xl md:text-xl max-w-xl mb-12 opacity-70 text-[#f15443]">
+    <p class="text-xl md:text-xl max-w-xl font-archive mb-12 opacity-70 text-[#f15443]">
       Bienvenid@ a mi portfolio
     </p>
 
