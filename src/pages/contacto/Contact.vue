@@ -8,6 +8,30 @@ import {
   Music2, // para tiktok
   Palette
 } from "lucide-vue-next"
+import { ref } from 'vue';
+import type { DateValue } from 'reka-ui';
+import { Button } from '@/components/ui/button'
+import { Calendar } from '@/components/ui/calendar'
+import { Label } from '@/components/ui/label'
+import { Input } from '@/components/ui/input'
+import {
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from '@/components/ui/select'
+
+import {
+  Popover,
+  PopoverContent,
+  PopoverTrigger,
+} from '@/components/ui/popover'
+
+
+
+
+
 
 
 const menuItems = [
@@ -23,7 +47,7 @@ const menuItems = [
   }
 ]
 
-
+const dies = ref<DateValue>() 
 
 interface Social {
   name: string
@@ -63,6 +87,8 @@ const socials: Social[] = [
 
 
 <template>
+
+   
 <NavigatorPrimarius 
         :items="menuItems"
         home-route="/"
@@ -120,11 +146,93 @@ const socials: Social[] = [
   </div>
  </section>
   <section id="orders">
-  <div class="min-h-screen min-w-screen bg-[#fdeeca] flex justify-center items-center flex-col">
-        <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">Contacto</h1>
-  </div>
-  </section>
 
+     
+  <div class="min-h-screen min-w-screen bg-[#fdeeca] flex justify-center items-center flex-col">
+   
+        <h1 class="text-7xl md:text-8xl tracking-tight mb-8 text-[#f15443] font-display text-left">Encargos</h1>
+       
+         <div class="w-full max-w-md mx-auto lg:max-w-none lg:w-1/2 ">
+        <form  
+ class="space-y-6 bg-[#fdeeca] border-2 border-[#f15443]  p-8 rounded-lg shadow-lg ">
+          <div class="space-y-2">
+                  
+             <Label for="nomen" class="text-[#f15443] font-archive">Nombre</Label>
+               <Input id="nomen" class="border-2 border-[#f15443] font-archive" required />
+
+
+          </div>
+                
+          <div class="space-y-2">
+              
+            <Label for="cognomen" class="text-[#f15443] font-archive">
+              
+              Apellidos
+            </Label>
+               <Input id="cognomen" class="border-2 border-[#f15443] font-archive" required />
+
+          </div>
+
+          <div class="space-y-2">
+
+    <Select required>
+    <SelectTrigger class="border-2 bg-[#f15443] border-[#f15443] font-archive text-[#fdeeca]">
+      <SelectValue class="text-[#fdeeca]" placeholder="Selecciona una misión" />
+    </SelectTrigger>
+
+          <SelectContent class="bg-white">
+              <SelectItem value="rescatare">
+                Rescate de rehenes
+              </SelectItem>
+              <SelectItem value="investigare">
+                Investigación criminal
+              </SelectItem>
+              <SelectItem value="persequi">
+                Persecución de villanos
+              </SelectItem>
+              <SelectItem value="defendere">
+                Defensa de Gotham
+              </SelectItem>
+            </SelectContent>
+  </Select>
+
+          </div>
+
+          <div class="space-y-2">
+
+          <Label class="text-[#f15443] font-archive">Fecha de la misión</Label>
+           <Popover>
+           <PopoverTrigger asChild>
+            <Button variant="outline" class="border-2 bg-[#f15443] border-[#f15443] font-archive text-[#fdeeca] hover:bg-[#fdeeca] hover:text-[#f15443]">
+            <span v-if="dies">
+             {{ dies.day }}/{{ dies.month }}/{{ dies.year}}
+            </span>
+
+             <span v-else>
+              Selecciona una fecha
+            </span>
+            </Button>
+           </PopoverTrigger>
+          <PopoverContent>
+              <Calendar v-model="dies" class="border-2 bg-[#f15443] border-[#f15443] font-archive text-[#fdeeca]"/>
+
+          </PopoverContent>
+          </Popover>
+
+          </div>
+
+          <Button
+          type="submit"
+          class="bg-[#fdeeca] border-2 border-[#f15443] w-full text-[#f15443] font-archive hover:bg-[#f15443] hover:text-[#fdeeca]"
+          > Enviar solicitud </Button>
+            
+        </form>
+      </div>
+    </div>
+      
+
+</section>
+       
 
 
 
