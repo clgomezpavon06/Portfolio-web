@@ -6,13 +6,8 @@ import {
   Instagram,
   Linkedin,
   Music2, // para tiktok
-  Palette, // behance
-  PenLine, // substack
+  Palette
 } from "lucide-vue-next"
-import Card from '@/components/ui/card/Card.vue';
-import CardContent from '@/components/ui/card/CardContent.vue';
-import { ref } from 'vue';
-
 
 
 const menuItems = [
@@ -34,43 +29,33 @@ interface Social {
   name: string
   icon: any
   url: string
-  x: number
-  y: number
-  frase: string
+  user: string
 }
 
 const socials: Social[] = [
   {
     name: "Instagram",
     icon: Instagram,
-    url: "https://instagram.com/tuusuario",
-    x: 20,
-    y: 40,
-    frase: "@claragp_2812"
+    url: "https://www.instagram.com/claragp_2812/",
+    user: "@claragp_2812"
   },
   {
     name: "Behance",
     icon: Palette,
     url: "https://behance.net/tuusuario",
-    x: 60,
-    y: 20,
-    frase: "Clara Gómez-Pavón"
+    user: "@claragp_2812"
   },
   {
     name: "TikTok",
     icon: Music2,
     url: "https://tiktok.com/@tuusuario",
-    x: 75,
-    y: 65,
-    frase: "Movimiento e intuición."
+    user: "@claragp_2812"
   },
   {
     name: "LinkedIn",
     icon: Linkedin,
     url: "https://linkedin.com/in/tuusuario",
-    x: 40,
-    y: 80,
-    frase: "Clara Gómez-Pavón"
+    user: "@claragp_2812"
   }
 ]
 
@@ -82,35 +67,67 @@ const socials: Social[] = [
         :items="menuItems"
         home-route="/"
         />
- <section id="socialmedia">
+        <section id="socialmedia">
+  <div class="min-h-screen w-full bg-[#fdeeca] flex justify-center items-center flex-col">
+    <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">Contacto</h1>
+<div class="flex items-center">
+   <div class="bg-[#fcf5e3] p-3 pb-8 shadow-xl w-80
+            rotate-3
+            hover:rotate-0
+            hover:scale-105
+            transition border-2 border-[#f15443] h-75">
+
+  <img src="/imagines/yopeque.jpg" class="w-full object-cover"/>
+
+  <p class="text-center mt-5 font-secret text-sm text-[#f15443]">
+    ¿te interesa mi trabajo? ¡Contáctame!
+  </p>
+
+</div>
+
+ 
+ <div class="flex flex-col justify-start md:flex-col gap-5 mt-10 ml-30">
+        <div
+          v-for="social in socials"
+          :key="social.name"
+          class="relative group flex flex-row items-center"
+        >
+  <component
+      :is="social.icon"
+      class="w-8 h-8 cursor-pointer transition duration-300 group-hover:scale-125 text-[#f15443]"
+    />
+<!-- tarjetita -->
+    <div class="h-25 w-50 opacity-0 group-hover:opacity-100 bg-[#f15443] transition-all ml-5 rounded-md shadow-[#f15443] shadow-md
+    flex flex-col justify-center items-center"> 
+      
+     <p class="font-archive text-[#fdeeca]">{{ social.name }} </p>
+     <p class="text-[#fdeeca]">{{ social.user }}</p>
+      <a
+          :href="social.url"
+          target="_blank"
+          class="text-md text-[#fdeeca] hover:underline"
+        >
+          visitar perfil
+        </a>
+    </div>
+  
+  </div>
+  <div class="rounded-md bg-[#f15443]">
+  </div>
+  </div> 
+
+</div>
+  </div>
+ </section>
+  <section id="orders">
   <div class="min-h-screen min-w-screen bg-[#fdeeca] flex justify-center items-center flex-col">
         <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">Contacto</h1>
-        <!-- <div class="flex"> -->
-     <!-- <Card class="rounded-full bg-[#f15443] w-20 h-10 hover:w-40 transition-all mt-7"
-     v-for="Social in socials">
-    <CardContent>
-    <img class="text-2xl font-display text-[#fdeeca]">
-          {{ Social.icon}}
-        </img>
-    </CardContent>
-    </Card> -->
-
-   <!-- </div> -->
-    
-    </div>
+  </div>
+  </section>
 
 
- </section>
 
-  <section id="orders">
-  <div class="min-h-screen min-w-screen bg-[#fdeeca] flex justify-center items-center">
-        <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">Encargos</h1>
-    </div>
 
-    
-
- </section>
-  
 </template>
 
 <style scoped>
