@@ -85,18 +85,18 @@ function cerrarPrograma() {
                 <!-- Imagen y texto portada -->
         <div class="min-h-screen flex flex-col-reverse gap-8 justify-center items-center md:flex-row md:gap-12  bg-[#fdeeca]  ">
          <img src="/imagines/miniyo.png" alt="imagen no disponible :("
-            class="h-100 md:h-120 lg:h-140 w-auto object-contain 
+            class="h-100 mb-20 md:h-120 lg:h-140 w-auto object-contain 
             transition-transform duration-300 ease-out
             hover:rotate-2 hover:-translate-y-2"       
         >
                 <!-- Solo texto -->
             <div class="flex flex-col justify-center items-start px-6 py-10">
             <!-- título -->
-                <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">
+                <h1 class="text-7xl md:text-8xl mt-15 tracking-tight mb-1 text-[#f15443] font-display text-left">
                     Sobre mí
                 </h1>
             <!-- Subtítulo -->
-                <p class="text-xl md:text-xl max-w-xl opacity-100 text-[#f15443] text-left">
+                <p class="text-[20px] md:text-xl max-w-xl opacity-100 text-[#f15443] text-left font-archive">
                 ¡Hola! Soy Clara Gómez-Pavón Durán, estudiante de diseño y tecnologías creativas en la Universitat
                 Politécnica de València. Tengo 19 años y mucha pasión por aprender. Aquí te cuento un poco más sobre mí
                 y mis intereses.
@@ -106,7 +106,7 @@ function cerrarPrograma() {
     </section>
 
 <section id="interests"
-class="  bg-[#f15443] flex flex-col justify-center items-center min-h-[60vh] lg:min-h-[95vh] gap-5"
+class="bg-[#f15443] flex flex-col justify-center items-center min-h-[60vh] lg:min-h-[95vh] gap-5"
 >
      <h1 class="hidden md:block md:text-8xl tracking-tight mb-1 md:text-left text-[#fdeeca] font-display"> Mis intereses </h1>
         <CarrusImaginum
@@ -133,7 +133,7 @@ class="  bg-[#fdeeca] flex flex-col justify-center items-center min-h-[60vh] lg:
 class="bg-[#fdeeca] flex flex-col justify-center items-center 
        min-h-[60vh] lg:min-h-[95vh] gap-10 py-20">
 
-  <h1 class="md:text-8xl tracking-tight text-[#f15443] font-display">
+  <h1 class="md:text-8xl text-4xl tracking-tight text-[#f15443] font-display">
     Programas que utilizo
   </h1>
 
@@ -154,7 +154,7 @@ class="bg-[#fdeeca] flex flex-col justify-center items-center
       />
 
       <div>
-        <h3 class="text-2xl font-display text-[#fdeeca]">
+        <h3 class="text-2xl font-display text-[#fdeeca] font-archive">
           {{ programa.nombre }}
         </h3>
       </div>
@@ -181,11 +181,11 @@ class="bg-[#fdeeca] flex flex-col justify-center items-center
       class="h-24 w-24 object-contain mb-6"
     />
 
-    <h3 class="text-3xl font-display text-[#f15443] mb-4">
+    <h3 class="text-3xl font-archive text-[#f15443] mb-4">
       {{ programaActivo.nombre }}
     </h3>
 
-    <p class="text-[#f15443]/80">
+    <p class="text-[#f15443] font-archive">
       {{ programaActivo.descripcion }}
     </p>
 

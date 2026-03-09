@@ -7,10 +7,10 @@
 <template>
 
 
-<div class="flex flex-col gap-10">
+<div class="flex flex-col md:gap-10">
 
  <section class="flex flex-row w-full h full">
-             <div class="bg-[#fcf5e3] p-3 pb-8 shadow-xl w-60
+             <div class="hidden md:block bg-[#fcf5e3] p-3 pb-8 shadow-xl w-60
             rotate--4
             hover:rotate-0
             hover:scale-105
@@ -25,7 +25,7 @@
 </div>
 
 
-         <div class="bg-[#fcf5e3] p-3 pb-8 shadow-xl w-60
+         <div class="hidden md:block bg-[#fcf5e3] p-3 pb-8 shadow-xl w-60
             rotate-3
             hover:rotate-0
             hover:scale-105
@@ -39,7 +39,7 @@
 
 </div>
 
-    <p class="text-[#2f496f] mb-10 text-left font-archive ml-15 mt-10 max-w-2xl">En esta página podrás ver algunos de los proyectos que he realizado a lo largo de los años. Desde siempre la pasión por
+    <p class="text-[#2f496f] mb-10 text-left font-archive md:ml-15  md:mt-10 max-w-2xl">En esta página podrás ver algunos de los proyectos que he realizado a lo largo de los años. Desde siempre la pasión por
     crear me ha guiado tanto a nivel académico como personal, especialmente mi creciente interés por la ilustración y el diseño gráfico.
     </p>
     </section>
@@ -47,7 +47,7 @@
       
 <section class="flex flex-row ">
 
-     <div class="bg-[#fcf5e3] p-3 pb-8 shadow-xl w-60 h-70
+     <div class="hidden md:block bg-[#fcf5e3] p-3 pb-8 shadow-xl w-60 h-70
             rotate--3
             hover:rotate-0
             hover:scale-105
@@ -63,7 +63,7 @@ dibujo del faro  </p>
 
 </div>
 
-         <div class="bg-[#fcf5e3] p-3 pb-8 shadow-xl w-60
+         <div class="hidden md:block bg-[#fcf5e3] p-3 pb-8 shadow-xl w-60
             rotate-3
             hover:rotate-0
             hover:scale-105

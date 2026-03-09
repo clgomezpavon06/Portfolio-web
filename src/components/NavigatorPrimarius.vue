@@ -63,7 +63,7 @@ const videreMenu = ref<boolean>(true)
   >
       <RouterLink :to="homeRoute">
           <HouseHeart
-                  class=" mt-1 mb-2 h-15 w-15 rounded-lg text-[#fdeeca]  hover:bg-[#fdeeca] hover:text-[#f15443]  transition-colors "
+                  class=" md:mt-1 mb-2 md:h-15 md:w-15 h-10 w-10 mt-4  rounded-lg text-[#fdeeca]  hover:bg-[#fdeeca] hover:text-[#f15443]  transition-colors "
                    />
       </RouterLink>
 
@@ -75,7 +75,7 @@ const videreMenu = ref<boolean>(true)
             :href="item.href"
              @click.prevent="item.onClick ? item.onClick() : null"> 
             <NavigationMenuLink :class="[navigationMenuTriggerStyle(), 
-            'bg-[#fdeeca] text-[#f15443] text-md hover:bg-[#f15443] hover:text-[#fdeeca]  hover:border-2 hover:border-[#fdeeca] transition-transform duration-300 ease-out hover:rotate-2 hover:-translate-y-2']">
+            'bg-[#fdeeca] text-[#f15443] md:text-[15px] hover:bg-[#f15443] hover:text-[#fdeeca]  hover:border-2 hover:border-[#fdeeca] transition-transform font-archive duration-300 ease-out hover:rotate-2 hover:-translate-y-2 w-23 h-5 md:h-10 md:w-35 md:-md text-[12px]']">
               {{ item.label }}
             </NavigationMenuLink>   
             </a>
