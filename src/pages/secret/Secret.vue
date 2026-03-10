@@ -1,9 +1,7 @@
 <script setup lang="ts">
 import { ref } from 'vue';
 
-const ventanaAbierta = ref(null)
-
-
+const ventanaAbierta = ref<'musica' | 'peliculas' | 'movies' | 'places' | null>(null)
 </script>
 
 

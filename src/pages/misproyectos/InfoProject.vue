@@ -6,7 +6,7 @@ import { ref } from 'vue';
 const route = useRoute()
 const id = Number(route.params.id)
 
-const proyecto = proyectos.find(p => p.id === id)
+const proyecto = proyectos.find(p => p.id === id)!
 const velocidadPorImagen = 4 // segundos por imagen
 
 const duracion = proyecto.images.length * velocidadPorImagen
