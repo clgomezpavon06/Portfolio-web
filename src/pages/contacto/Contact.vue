@@ -95,7 +95,12 @@ const socials: Social[] = [
         />
         <section id="socialmedia">
 <div class="min-h-screen w-full bg-[#fdeeca] flex justify-center items-center flex-col">
-    <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">Contacto</h1>
+  <div class="flex flex-row gap-5">
+    <img src="/imagines/button.png" alt="" class=" h-15 mb-10 md:mt-5 transition-transform duration-500 hover:rotate-180">
+ <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">Contacto</h1>
+ <img src="/imagines/button.png" alt="" class=" h-15 mb-10 md:mt-5 transition-transform duration-500 hover:rotate-180">
+  </div>
+   
 <div class="flex items-center">
    <div class="hidden md:block bg-[#fcf5e3] p-3 pb-8 shadow-xl w-80
             rotate-3
@@ -149,8 +154,12 @@ const socials: Social[] = [
 
      
   <div class="min-h-screen min-w-screen bg-[#fdeeca] flex justify-center items-center flex-col">
-   
-        <h1 class="text-7xl md:text-8xl tracking-tight mb-8 text-[#f15443] font-display text-left">Encargos</h1>
+   <div class="flex flex-row gap-5">
+    <img src="/imagines/button.png" alt="" class=" h-15 mb-10 md:mt-5 transition-transform duration-500 hover:rotate-180">
+     <h1 class="text-7xl md:text-8xl tracking-tight mb-8 text-[#f15443] font-display text-left">Encargos</h1>
+ <img src="/imagines/button.png" alt="" class=" h-15 mb-10 md:mt-5 transition-transform duration-500 hover:rotate-180">
+  </div>
+       
        
          <div class="w-full max-w-md mx-auto lg:max-w-none lg:w-1/2 ">
         <form  
@@ -197,7 +206,7 @@ const socials: Social[] = [
 
           <div class="space-y-2">
 
-          <Label class="text-[#f15443] font-archive">Fecha de la misión</Label>
+          <Label class="text-[#f15443] font-archive">Fecha de la reunión</Label>
            <Popover>
            <PopoverTrigger asChild>
             <Button variant="outline" class="border-2 bg-[#f15443] border-[#f15443] font-archive text-[#fdeeca] hover:bg-[#fdeeca] hover:text-[#f15443]">

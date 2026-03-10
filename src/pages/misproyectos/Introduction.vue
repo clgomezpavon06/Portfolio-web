@@ -5,7 +5,12 @@
 </script>
 
 <template>
-
+<div class="flex flex-row gap-10">
+<img src="/imagines/botonazul.png" alt="" class="md:hidden h-15 mb-10 ">
+<img src="/imagines/botonazul.png" alt="" class="md:hidden h-15 mb-10 ">
+<img src="/imagines/botonazul.png" alt="" class="md:hidden h-15 mb-10 ">
+<img src="/imagines/botonazul.png" alt="" class="md:hidden h-15 mb-10 ">
+</div>
 
 <div class="flex flex-col md:gap-10">
 
@@ -39,11 +44,16 @@
 
 </div>
 
-    <p class="text-[#2f496f] mb-10 text-left font-archive md:ml-15  md:mt-10 max-w-2xl">En esta página podrás ver algunos de los proyectos que he realizado a lo largo de los años. Desde siempre la pasión por
+    <p class="text-[#2f496f] md:mb-10 text-left font-archive md:ml-15  md:mt-10 max-w-2xl">En esta página podrás ver algunos de los proyectos que he realizado a lo largo de los años. Desde siempre la pasión por
     crear me ha guiado tanto a nivel académico como personal, especialmente mi creciente interés por la ilustración y el diseño gráfico.
     </p>
     </section>
-   
+   <div class="md:hidden flex flex-row  mt-10 items-center gap-10">
+<img src="/imagines/botonazul.png" alt="" class="md:hidden h-15 mb-10 ">
+<img src="/imagines/botonazul.png" alt="" class="md:hidden h-15 mb-10 ">
+<img src="/imagines/botonazul.png" alt="" class="md:hidden h-15 mb-10 ">
+<img src="/imagines/botonazul.png" alt="" class="md:hidden h-15 mb-10 ">
+</div>
       
 <section class="flex flex-row ">
 
@@ -54,7 +64,7 @@
             transition order-1 border-2 border-[#4874b5]">
 
   <div class="w-full h-48 overflow-hidden">
-    <img src="/imagines/proyectos/elfaroDibujofinal.jpeg"
+    <img src="/imagines/proyectos/elfaroDibujo.jpg"
          class="w-full h-full object-cover"/>
   </div>
 
@@ -79,7 +89,7 @@ dibujo del faro  </p>
 
 </div>
 
-    <p class="text-[#2f496f]  text-left font-archive mr-15 mt-10 max-w-2xl">Muchas de las ideas que aparecen en mis proyectos nacen de cosas bastante cotidianas: conversaciones con otras personas, lugares que visito, libros, música o pequeños detalles que llaman mi atención.
+    <p class="text-[#2f496f] mb-20 text-left font-archive mr-15 md:mt-10 max-w-2xl">Muchas de las ideas que aparecen en mis proyectos nacen de cosas bastante cotidianas: conversaciones con otras personas, lugares que visito, libros, música o pequeños detalles que llaman mi atención.
 Me interesa especialmente cómo las experiencias personales pueden convertirse en punto de partida para crear
     </p>
     </section>

@@ -3,8 +3,7 @@ import Home from "@/pages/home/Home.vue";
 import Projects from "@/pages/misproyectos/Projects.vue";
 import AboutMe from "@/pages/sobremí/AboutMe.vue";
 import Secret from "@/pages/secret/Secret.vue";
-import Music from "@/pages/secret/Music.vue";
-import Cine from "@/pages/secret/Cine.vue";
+
 
 import { createRouter, createWebHashHistory } from "vue-router";
 import Template from "@/pages/misproyectos/Template.vue";
@@ -58,17 +57,7 @@ export const router = createRouter({
       path: '/secreta',
       name: 'secreta',
       component: Secret,
-    },
-        {
-          path: '/musica',
-          name: 'musica',
-          component: Music
-        },
-        {
-          path: '/tv',
-          name: 'tv',
-          component: Cine 
-        }
+    }
       ]
     }
 )

@@ -109,7 +109,12 @@ function cerrarPrograma() {
 <section id="interests"
 class="bg-[#f15443] flex flex-col justify-center items-center min-h-[60vh] lg:min-h-[95vh] gap-5"
 >
-     <h1 class="hidden md:block md:text-8xl tracking-tight mb-1 md:text-left text-[#fdeeca] font-display"> Mis intereses </h1>
+<div class="flex flex-row gap-5">
+    <img src="/imagines/button.png" alt="" class=" h-15 mb-10 md:mt-5 transition-transform duration-500 hover:rotate-180 hidden md:block">
+         <h1 class="hidden md:block md:text-8xl tracking-tight mb-1 md:text-left text-[#fdeeca] font-display"> Mis intereses </h1>
+
+ <img src="/imagines/button.png" alt="" class=" h-15 mb-10 md:mt-5 transition-transform duration-500 hover:rotate-180 hidden md:block">
+  </div>
         <CarrusImaginum
             :photos="photosInterests"
             basePath="/imagines"
@@ -121,7 +126,12 @@ class="bg-[#f15443] flex flex-col justify-center items-center min-h-[60vh] lg:mi
 <section id="skills"
 class="  bg-[#fdeeca] flex flex-col justify-center items-center min-h-[60vh] lg:min-h-[95vh] gap-5"
 >
-     <h1 class="hidden md:block md:text-8xl tracking-tight mb-1 md:text-left text-[#f15443] font-display"> Idiomas </h1>
+<div class="flex flex-row gap-5">
+    <img src="/imagines/button.png" alt="" class=" h-15 mb-10 md:mt-5 transition-transform duration-500 hover:rotate-180 hidden md:block">   
+<h1 class="hidden md:block md:text-8xl tracking-tight mb-1 md:text-left text-[#f15443] font-display"> Idiomas </h1>
+ <img src="/imagines/button.png" alt="" class=" h-15 mb-10 md:mt-5 transition-transform duration-500 hover:rotate-180 hidden md:block">
+  </div>
+     
         <CarrusImaginum
             :photos="photosSkills"
             basePath="/imagines"
