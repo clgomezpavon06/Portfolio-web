@@ -3,7 +3,6 @@ export interface Proyecto {
   id: number;
   nomen: string;
   imago: string;
-  quote: string;
   descriptione: string;
 }
 
@@ -55,8 +54,7 @@ export const proyectos = [
       '/imagines/proyectos/Cienaños10.jpg',
        '/imagines/proyectos/Cienaños11.jpg'
     ],
-    quote: "Cuando te atrape, te sacaré los ojos y te los meteré en los pantalones para que puedas ver cómo te pateo, ¿de acuerdo? ¡A continuación usaré tu lengua para pintar mi barco!",
-    descriptione: "Es un hombre áspero y malhumorado, generalmente malicioso y desagradable con la mayoría de los clientes que entran en su bar o en el Kwik e Mart."
+    descriptione: "Para este proyecto elaboré varias ilustraciones, así como el diseño de las guardas, lomo, portada y contraportada de una de mis novelas favoritas:'Cien años dde soledad' de Gabriel García Márquez. Para la elaboración de las ilustraciones realicé una importante labor de la investigación acerca de sus escenas más representativas mediante la lectura analítica. Tras un largo proceso de bocetado y pruebas cree las piezas finales para las que me serví de la técnica del gouache. Fue uno de los proyectos que más he disfrutado  "
   },
   
   {
@@ -71,8 +69,7 @@ export const proyectos = [
       '/imagines/proyectos/Letras2.jpg',
       '/imagines/proyectos/Letras3.jpg'
     ],
-    quote: "¿Recuerdas la ocasión cuando se comió mi pez dorado? Y mentiste y dijiste que nunca tuve un pez dorado. Entonces, ¿por qué tomé el cuenco, Bart? ¿Por qué tuve el cuenco?",
-    descriptione: "El mejor amigo de Bart Simpson, y también es el hijo de Kirk y Luann Van Houten. Milhouse es algo torpe, exige comida basura, y suele recibir el repudio tanto de los adultos como de otros niños de la primaria, sin embargo es un compañero leal para Bart."
+    descriptione: "Este proyecto se trata de mi aportación parcial al reto de instagram de 36 days of type. Dicho reto consistía en elaborar una tipografía propia siguiendo un concepto cualquiera. Mi concepto elegido fue la nostalgia, por lo que opté por combinar dos cosas que en mi opinión eran símbolos de nostalgia: fotos en blanco y negro y nostalgia. Es por ello que el resultado combina la técnica fotográfica con el collage así como colores vivos y llamativos con el blanco y negro."
   },
   
   {
@@ -88,8 +85,7 @@ export const proyectos = [
      
     ],
     imago: "miniaturaSiete.jpg",
-    quote: "¡Ah! El licor dulce alivia el dolor",
-    descriptione: "Está asociado principalmente a la industria del entretenimiento, y usualmente se presenta como un actor en búsqueda de su próximo gran trabajo. Aparece comúnmente en escenas de introducción de películas o programas de TV, en los que habla de sus demostrados logros precedidos por ¿alguien se acuerda de mí en…?"
+    descriptione: "Este proyecto tenía como objetivo la elaboración de un cartel para la obra de teatro 'Siete' por Alejandra Winkler. El cartel debía representar uno de los siete pecados capitales, en este caso la pereza. Se nos propuso probar con fotografía, con forma y con textura. Mediante estas tres formas exploramos las posibilidades expresivas de las técnicas y las maneras de representar el sentimiento de pereza. Finalmente se escogió el cartel fotográfico."
   },
   
   {
@@ -108,8 +104,7 @@ export const proyectos = [
       
      
     ],
-    quote: "¡En teoría, el comunismo funciona! En teoria",
-    descriptione: "Esposo de Marge Simpson y padre de tres hijos: Bart, Lisa y Maggie. Trabaja como auxiliar de mantenimiento en la planta de la fábrica nuclear de Springfield. Homer se caracteriza por ser perezoso, soñador, ocasionalmente torpe, amante de la cerveza."
+    descriptione: "Este proyecto consistía exclusivamente en maquetar un artículo de revista. De esta manera el objetivo principal era la legibilidad y fácil comprensión del texto, así como el respeto por las jerarquías visuales y la armonía entre espacio blanco y cuerpo de texto. Resultó todo un reto, ya que no se nos permitía utilizar nada más que tipografía. No obstante, disfruté del proceso y me motivó a elaborar más proyectos de maquetación"
   },
   
   {
@@ -127,8 +122,7 @@ export const proyectos = [
       '/imagines/proyectos/Chocolate4.jpg',
      
     ],
-    quote: "¿Inflamable significa inflamable? ¡Qué país!",
-    descriptione: "Doctor ignorante y descuidado. Su verdadero nombre es Nick Riviera y se presenta como nacido en Cuba. Estudió medicina por correo en la Universidad de Costa Rica, título conseguido casi sin estudiar. Como médico, es incompetente, descuidado y más preocupado por salvar su propio pellejo que por tratar a sus pacientes con el cuidado y respeto que merecen"
+    descriptione: "Este proyecto consistió en el diseño de la identidad de marca de una marca de chocolate ecológico. Se elaboró desde el packaging hasta la imagen en redes sociales. El principal objetivo era realizar una identidad que transmitiese cercanía y confianza. Además buscamos elaborar, mediante la ilustración de patrones y la utilización de iconos un código visual flexible y facilmente adaptable a distintos medios."
   },
 
   {
@@ -143,8 +137,7 @@ export const proyectos = [
       '/imagines/proyectos/ilustracionMorada2.jpg',
       '/imagines/proyectos/ilustracionMorada3.jpg',
     ],
-    quote: "¿Inflamable significa inflamable? ¡Qué país!",
-    descriptione: "Doctor ignorante y descuidado. Su verdadero nombre es Nick Riviera y se presenta como nacido en Cuba. Estudió medicina por correo en la Universidad de Costa Rica, título conseguido casi sin estudiar. Como médico, es incompetente, descuidado y más preocupado por salvar su propio pellejo que por tratar a sus pacientes con el cuidado y respeto que merecen"
+    descriptione: "Esta pieza se trata de un proyecto personal en el que quise explorar la técnica de la pintura digital. Con esta ilustración buscaba experimentar con la expresividad del personaje y con la capacidad comunicativa de una paleta de colores limitada. Procuré que aquello que transmitía el personaje acompañara a lo que se decía en la frase complementaria."
   }
 ];
 
