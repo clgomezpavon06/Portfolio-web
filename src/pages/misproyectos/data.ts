@@ -22,7 +22,7 @@ export const proyectos = [
       '/imagines/proyectos/entintadocómic.jpg',
       '/imagines/proyectos/procesoComic1.jpg',
       '/imagines/proyectos/procesoComic2.jpg',
-      '/imagines/proyectos/procesoComic3.jpg'
+      '/imagines/proyectos/procesoComi.jpg'
     ],
     descriptione: "Para este proyecto hice un cómic acerca de una anécdota personal. Combiné la técnica analógica y la digital, haciendo así el entintado a mano y el color en digital. Durante el proceso aprendí a sintetizar y encontrar la mejor manera de representar situaciones, expresiones, movimiento, espacios y personajes."
   },
@@ -95,7 +95,19 @@ export const proyectos = [
   {
     id: 4, 
     nomen: "Maquetación artículo",
-    imago: "miniaturaArticulo.jpg",
+    imago: "Articulo1.jpg",
+     images: [
+      '/imagines/proyectos/Articulo1.jpg',
+      '/imagines/proyectos/Articulo2.jpg',
+      '/imagines/proyectos/Articulo3.jpg',
+      '/imagines/proyectos/Articulo4.jpg',
+      '/imagines/proyectos/Articulo1.jpg',
+      '/imagines/proyectos/Articulo2.jpg',
+      '/imagines/proyectos/Articulo3.jpg',
+      '/imagines/proyectos/Articulo4.jpg',
+      
+     
+    ],
     quote: "¡En teoría, el comunismo funciona! En teoria",
     descriptione: "Esposo de Marge Simpson y padre de tres hijos: Bart, Lisa y Maggie. Trabaja como auxiliar de mantenimiento en la planta de la fábrica nuclear de Springfield. Homer se caracteriza por ser perezoso, soñador, ocasionalmente torpe, amante de la cerveza."
   },
@@ -103,7 +115,7 @@ export const proyectos = [
   {
     id: 5,
     nomen: "Diseño de packaging",
-    imago: "miniaturaChocolate.png",
+    imago: "miniaturaChocolate.jpg",
      images: [
       '/imagines/proyectos/Chocolate1.jpg',
       '/imagines/proyectos/Chocolate2.jpg',
@@ -114,6 +126,22 @@ export const proyectos = [
       '/imagines/proyectos/Chocolate3.jpg',
       '/imagines/proyectos/Chocolate4.jpg',
      
+    ],
+    quote: "¿Inflamable significa inflamable? ¡Qué país!",
+    descriptione: "Doctor ignorante y descuidado. Su verdadero nombre es Nick Riviera y se presenta como nacido en Cuba. Estudió medicina por correo en la Universidad de Costa Rica, título conseguido casi sin estudiar. Como médico, es incompetente, descuidado y más preocupado por salvar su propio pellejo que por tratar a sus pacientes con el cuidado y respeto que merecen"
+  },
+
+  {
+    id: 6,
+    nomen: "Ilustración personal",
+    imago: "ilustracionMorada2.jpg",
+     images: [
+      '/imagines/proyectos/ilustracionMorada1.jpg',
+      '/imagines/proyectos/ilustracionMorada2.jpg',
+      '/imagines/proyectos/ilustracionMorada3.jpg',
+      '/imagines/proyectos/ilustracionMorada1.jpg',
+      '/imagines/proyectos/ilustracionMorada2.jpg',
+      '/imagines/proyectos/ilustracionMorada3.jpg',
     ],
     quote: "¿Inflamable significa inflamable? ¡Qué país!",
     descriptione: "Doctor ignorante y descuidado. Su verdadero nombre es Nick Riviera y se presenta como nacido en Cuba. Estudió medicina por correo en la Universidad de Costa Rica, título conseguido casi sin estudiar. Como médico, es incompetente, descuidado y más preocupado por salvar su propio pellejo que por tratar a sus pacientes con el cuidado y respeto que merecen"

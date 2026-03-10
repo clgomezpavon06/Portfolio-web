@@ -3,7 +3,8 @@ import CarrusImaginum from '@/components/CarrusImaginum.vue';
 import NavigatorPrimarius from '@/components/NavigatorPrimarius.vue';
 import { scrollToSection } from '@/utils/scrollToSection';
 import { ref } from 'vue';
-const photosInterests = ["megustalamusica", "megustalaescritura","megustalailustración" ]; 
+const photosInterests = ["megustalamusica", "megustalaescritura","megustalailustración","Programación" ]; 
+const photosSkills = ["Inglés", "Alemán","Italiano" ]; 
 const menuItems = [
   {
   label: 'Portada',
@@ -16,7 +17,7 @@ const menuItems = [
   onClick: () => scrollToSection('#interests')
   },
   {
-  label: 'Habilidades',
+  label: 'Idiomas',
   href:'#skills',
   onClick: () => scrollToSection('#skills')
   },
@@ -120,9 +121,9 @@ class="bg-[#f15443] flex flex-col justify-center items-center min-h-[60vh] lg:mi
 <section id="skills"
 class="  bg-[#fdeeca] flex flex-col justify-center items-center min-h-[60vh] lg:min-h-[95vh] gap-5"
 >
-     <h1 class="hidden md:block md:text-8xl tracking-tight mb-1 md:text-left text-[#f15443] font-display"> Mis habilidades </h1>
+     <h1 class="hidden md:block md:text-8xl tracking-tight mb-1 md:text-left text-[#f15443] font-display"> Idiomas </h1>
         <CarrusImaginum
-            :photos="photosInterests"
+            :photos="photosSkills"
             basePath="/imagines"
             :autoPlayDelay="2000"
             variant="red"

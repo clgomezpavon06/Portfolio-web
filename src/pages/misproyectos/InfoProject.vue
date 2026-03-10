@@ -7,6 +7,9 @@ const route = useRoute()
 const id = Number(route.params.id)
 
 const proyecto = proyectos.find(p => p.id === id)
+const velocidadPorImagen = 4 // segundos por imagen
+
+const duracion = proyecto.images.length * velocidadPorImagen
 
 const paused = ref(false)
 
@@ -25,7 +28,8 @@ const toggleScroll = () => {
 <div
 class="scroll-track flex md:flex-col"
 @click="toggleScroll"
-:style="{ animationPlayState: paused ? 'paused' : 'running' }"
+:style="{ animationPlayState: paused ? 'paused' : 'running' ,
+  animationDuration: duracion + 's'}"
 >
 
 <img

@@ -78,7 +78,7 @@ class=" "
 :class="['md:hidden absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center shadow-lg ml-10 rounded-full font-archive ',
               nuncPagina === 1
               ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
-              : 'bg-[#fdeeca] border-2 border-[#4874b5] text-[#4874b5] '
+              : 'bg-[#fdeeca] border-2 border-[#4874b5] text-[#4874b5] hover:bg-[#4874b5] hover:text-[#fdeeca] '
             ]"
 >
 ←

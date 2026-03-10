@@ -48,13 +48,13 @@ const isCream = computed(() => props.variant === 'cream')
           ]">
             <CardContent   
             :class="[
-            'flex aspect-6/4 items-center justify-center p-6',
+            'flex w-100 h-100  items-center justify-center p-6',
              isCream ? 'bg-[#fdeeca]' : 'bg-[#f15443]'
             ]">
 
-             <img :src="`${props.basePath}/${photo}.png`" 
+             <img :src="`${props.basePath}/${photo}.jpg`" 
              :alt="`Image ${index + 1}`"
-             class=" w-full h-full object-cover"
+             class=" w-full h-full object-contain"
              > 
             </CardContent>
           </Card>
