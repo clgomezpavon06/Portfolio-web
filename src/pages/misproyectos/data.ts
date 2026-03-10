@@ -16,14 +16,14 @@ export const proyectos = [
       '/imagines/proyectos/entintadocómic.jpg',
       '/imagines/proyectos/procesoComic1.jpg',
       '/imagines/proyectos/procesoComic2.jpg',
-      '/imagines/proyectos/procesoComic3.jpg',
+      '/imagines/proyectos/procesoComi.jpg',
       '/imagines/proyectos/comcFinal.jpg',
       '/imagines/proyectos/entintadocómic.jpg',
       '/imagines/proyectos/procesoComic1.jpg',
       '/imagines/proyectos/procesoComic2.jpg',
       '/imagines/proyectos/procesoComi.jpg'
     ],
-    descriptione: "Para este proyecto hice un cómic acerca de una anécdota personal. Combiné la técnica analógica y la digital, haciendo así el entintado a mano y el color en digital. Durante el proceso aprendí a sintetizar y encontrar la mejor manera de representar situaciones, expresiones, movimiento, espacios y personajes."
+    descriptione: "Para este proyecto realicé un cómic basado en una anécdota personal. Combiné técnica analógica y digital: entintado a mano y color en digital. Durante el proceso trabajé la síntesis narrativa y la representación de expresiones, movimiento, espacios y personajes."
   },
 
   {
