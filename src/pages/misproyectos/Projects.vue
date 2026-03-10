@@ -30,13 +30,12 @@ const irProyecto = (id:number) => {
 
 
 <template>
-
-  <div class="grid grid-cols-1 md:grid-cols-2 gap-10 p-10">
+  <div>
+ <div class="grid grid-cols-1 md:grid-cols-2 gap-10 p-10">
 <div
 v-for="(proyecto, index) in listaProyectos"
 :key="proyecto.id"
-class="relative bg-[#fcf5e3] p-3 pb-8 shadow-xl w-64
-transition duration-300
+class="relative bg-[#fcf5e3] p-3 pb-8 shadow-xl w-64 transition duration-300
 hover:scale-105
 group
 cursor-pointer border-2 border-[#4874b5]  "
@@ -65,16 +64,45 @@ class="bg-[#fdeeca] text-[#4874b5] px-4 py-2 font-archive
 hover:scale-110 transition"
 >
 Ver proyecto
+  </button>
+
+  
+  </div>
+  </div>
+  </div> 
+  <div class="">
+ <button
+@click="ireAdPagina(nuncPagina - 1)"
+:disabled="nuncPagina === 1"
+class=" "
+:class="['md:hidden absolute left-2 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center shadow-lg ml-10 rounded-full font-archive ',
+              nuncPagina === 1
+              ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
+              : 'bg-[#fdeeca] border-2 border-[#4874b5] text-[#4874b5] '
+            ]"
+>
+←
 </button>
 
-</div>
-
+<button
+@click="ireAdPagina(nuncPagina + 1)"
+:disabled="nuncPagina === totalPaginae"
+class=""
+ :class="['md:hidden absolute right-2 top-1/2 -translate-y-1/2 w-10 h-10 flex items-center justify-center shadow-lg  mr-10 rounded-full font-archive',
+              nuncPagina === totalPaginae
+              ? 'bg-gray-200 text-gray-400 cursor-not-allowed'
+              : 'bg-[#fdeeca] border-2 border-[#4874b5] text-[#4874b5] hover:bg-[#4874b5] hover:text-[#fdeeca]'
+        ]"
+>
+→
+</button>
   </div>
-     
+ 
   
-</div>
-       
-       <div class="flex items-center justify-center gap-2 mt-4">
+  </div>
+
+ 
+       <div class="hidden md:flex items-center justify-center gap-2 mt-4">
           <button
             @click="ireAdPagina(nuncPagina - 1)"
             :disabled="nuncPagina === 1"
@@ -112,25 +140,6 @@ Ver proyecto
             Siguiente
           </button>
         </div>
-
-
-
-   
-
-
-
-
-      
-    
-       
-   
-   
-
-
-    
-
-
-
 </template>
 
 <style scoped>

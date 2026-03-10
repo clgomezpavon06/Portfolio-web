@@ -36,7 +36,7 @@ import {
 
 const menuItems = [
   {
-  label: 'Redes sociales',
+  label: 'Contacto',
   href:'#socialmedia',
   onClick: () => scrollToSection('#socialmedia')
   },
@@ -97,7 +97,7 @@ const socials: Social[] = [
   <div class="min-h-screen w-full bg-[#fdeeca] flex justify-center items-center flex-col">
     <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">Contacto</h1>
 <div class="flex items-center">
-   <div class="bg-[#fcf5e3] p-3 pb-8 shadow-xl w-80
+   <div class="hidden md:block bg-[#fcf5e3] p-3 pb-8 shadow-xl w-80
             rotate-3
             hover:rotate-0
             hover:scale-105
