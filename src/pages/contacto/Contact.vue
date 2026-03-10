@@ -94,7 +94,7 @@ const socials: Social[] = [
         home-route="/"
         />
         <section id="socialmedia">
-  <div class="min-h-screen w-full bg-[#fdeeca] flex justify-center items-center flex-col">
+<div class="min-h-screen w-full bg-[#fdeeca] flex justify-center items-center flex-col">
     <h1 class="text-7xl md:text-8xl tracking-tight mb-1 text-[#f15443] font-display text-left">Contacto</h1>
 <div class="flex items-center">
    <div class="hidden md:block bg-[#fcf5e3] p-3 pb-8 shadow-xl w-80
@@ -177,21 +177,18 @@ const socials: Social[] = [
 
     <Select required>
     <SelectTrigger class="border-2 bg-[#f15443] border-[#f15443] font-archive text-[#fdeeca]">
-      <SelectValue class="text-[#fdeeca]" placeholder="Selecciona una misión" />
+      <SelectValue class="text-[#fdeeca]" placeholder="Tipo de encargo" />
     </SelectTrigger>
 
           <SelectContent class="bg-white">
               <SelectItem value="rescatare">
-                Rescate de rehenes
+               Ilustración
               </SelectItem>
               <SelectItem value="investigare">
-                Investigación criminal
+                Diseño Gráfico
               </SelectItem>
               <SelectItem value="persequi">
-                Persecución de villanos
-              </SelectItem>
-              <SelectItem value="defendere">
-                Defensa de Gotham
+               Desarrollo Web
               </SelectItem>
             </SelectContent>
   </Select>

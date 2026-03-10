@@ -7,7 +7,7 @@ import { HouseHeart } from 'lucide-vue-next';
 
 <template>
     <header class="flex justify-between items-center bg-[#4874b5]/80 backdrop-blurborder-b-2 border-[#2f496f]  px-6 py-3 font-archive tracking-wide">
-         <RouterLink to="homeRoute">
+         <RouterLink to="/">
             <HouseHeart
          class=" mt-2 mb-2 md:h-15 md:w-17  h-10 w-10  text-[#fdeeca]  hover:bg-[#fdeeca]
           hover:text-[#2f496f]  transition-colors md:ml-5 "
