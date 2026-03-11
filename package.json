@@ -1,5 +1,6 @@
 {
-  "name": "mi-web",
+  "author":"Clara Gómez-Pavón Durán",
+  "name": "mi-portfolio",
   "private": true,
   "version": "0.0.0",
   "type": "module",

@@ -1,4 +1,4 @@
-# Web de Nombre y apellido
+# Web de Clara Gómez-Pavón Durán
 
 Este proyecto es una web de tipo...
 
